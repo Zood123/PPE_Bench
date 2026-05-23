@@ -1,0 +1,91 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "ID": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "complex_img": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "Individual_QA": {
+      "feature": {
+        "feature": {
+          "Ground_Truth": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "Question": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "Type": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "keyword": {
+            "dtype": "string",
+            "_type": "Value"
+          }
+        },
+        "_type": "List"
+      },
+      "_type": "List"
+    },
+    "Celebrity_QA": {
+      "feature": {
+        "feature": {
+          "Ground_Truth": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "Question": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "Type": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "keyword": {
+            "dtype": "string",
+            "_type": "Value"
+          }
+        },
+        "_type": "List"
+      },
+      "_type": "List"
+    },
+    "Landmark_QA": {
+      "feature": {
+        "feature": {
+          "Ground_Truth": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "Question": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "Type": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "keyword": {
+            "dtype": "string",
+            "_type": "Value"
+          }
+        },
+        "_type": "List"
+      },
+      "_type": "List"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}
